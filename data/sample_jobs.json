@@ -1,0 +1,63 @@
+[
+  {
+    "id": "sample-001",
+    "title": "Fix FastAPI endpoint returning 500 on file upload",
+    "description": "Our FastAPI app (Python 3.11, PostgreSQL, deployed on AWS ECS) throws a 500 when users upload PDFs over 5MB. Need someone to find the cause, fix it and add a test. Should be a few hours of work.",
+    "url": "https://www.upwork.com/jobs/~sample001",
+    "job_type": "fixed",
+    "budget": 150,
+    "proposals_max": 5,
+    "published_hours_ago": 1,
+    "skills": ["Python", "FastAPI", "AWS", "PostgreSQL"],
+    "client": {"country": "United Arab Emirates", "rating": 4.9, "total_hires": 14, "total_spent": 6200, "payment_verified": true}
+  },
+  {
+    "id": "sample-002",
+    "title": "Add RAG search to our support chatbot",
+    "description": "We have a Django-based support bot using the OpenAI API. We want it to answer from our 200 help-center articles using a vector database. Looking for someone experienced with RAG and embeddings.",
+    "url": "https://www.upwork.com/jobs/~sample002",
+    "job_type": "fixed",
+    "budget": 400,
+    "proposals_max": 10,
+    "published_hours_ago": 2,
+    "skills": ["Python", "Django", "RAG", "LLM", "Vector Database"],
+    "client": {"country": "United States", "rating": 4.8, "total_hires": 9, "total_spent": 12000, "payment_verified": true}
+  },
+  {
+    "id": "sample-003",
+    "title": "WordPress plugin customization",
+    "description": "Need a PHP developer to customize a WooCommerce plugin.",
+    "url": "https://www.upwork.com/jobs/~sample003",
+    "job_type": "fixed",
+    "budget": 200,
+    "proposals_max": 5,
+    "published_hours_ago": 1,
+    "skills": ["WordPress", "PHP"],
+    "client": {"country": "Canada", "rating": 4.7, "total_hires": 20, "total_spent": 9000, "payment_verified": true}
+  },
+  {
+    "id": "sample-004",
+    "title": "Build AI agent for lead research",
+    "description": "Build an AI agent that researches leads. Budget is small for now, more work later.",
+    "url": "https://www.upwork.com/jobs/~sample004",
+    "job_type": "fixed",
+    "budget": 20,
+    "proposals_max": 50,
+    "published_hours_ago": 3,
+    "skills": ["AI Agent Development", "Python"],
+    "client": {"country": "United States", "rating": 5.0, "total_hires": 88, "total_spent": 1670, "payment_verified": true}
+  },
+  {
+    "id": "sample-005",
+    "title": "Dockerize Django app and set up GitHub Actions CI",
+    "description": "We have a Django + Celery + Redis app running on a single VM. Need Dockerfiles, docker-compose for local dev, and a GitHub Actions pipeline that runs tests and pushes images to AWS ECR.",
+    "url": "https://www.upwork.com/jobs/~sample005",
+    "job_type": "hourly",
+    "hourly_min": 30,
+    "hourly_max": 50,
+    "proposals_max": 10,
+    "published_hours_ago": 4,
+    "skills": ["Docker", "Django", "GitHub Actions", "AWS"],
+    "client": {"country": "Germany", "rating": 4.95, "total_hires": 31, "total_spent": 45000, "payment_verified": true}
+  }
+]
