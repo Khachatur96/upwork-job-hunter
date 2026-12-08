@@ -11,6 +11,9 @@ class Settings(BaseSettings):
 
     database_url: str = "sqlite:///./jobhunter.db"
 
+    # Read from .env here and passed to the SDK explicitly: the SDK itself only looks at
+    # real environment variables, not at .env files.
+    anthropic_api_key: str | None = None
     llm_model: str = "claude-opus-5-5"
     llm_effort: str = "medium"
 

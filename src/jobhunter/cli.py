@@ -33,7 +33,15 @@ def main() -> None:
     elif args.cmd == "scan":
         from jobhunter.pipeline import run_scan
 
-        result = run_scan(app.source, app.session_factory, settings, app.store, app.judge, app.notifier)
+        try:
+            result = run_scan(app.source, app.session_factory, settings, app.store, app.judge, app.notifier)
+        except TypeError as e:
+            if "authentication" not in str(e):
+                raise
+            raise SystemExit(
+                "No Claude credentials found. Set ANTHROPIC_API_KEY=sk-ant-... in .env "
+                "(get a key at console.anthropic.com), or run `ant auth login`."
+            )
         print(asdict(result))
 
 

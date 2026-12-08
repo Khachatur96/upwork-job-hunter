@@ -2,6 +2,8 @@
 
 from dataclasses import dataclass
 
+import anthropic
+
 from sqlalchemy.orm import Session, sessionmaker
 
 from jobhunter.config import Settings
@@ -32,6 +34,12 @@ def build_app(settings: Settings) -> App:
         session_factory=make_session_factory(settings.database_url),
         source=build_source(settings),
         store=ProfileStore.persistent(settings.chroma_dir),
-        judge=ClaudeJudge(settings.llm_model, settings.llm_effort),
+        judge=ClaudeJudge(
+            settings.llm_model,
+            settings.llm_effort,
+            # With no key, the SDK falls back to ANTHROPIC_API_KEY / `ant auth login`.
+            client=anthropic.Anthropic(api_key=settings.anthropic_api_key)
+            if settings.anthropic_api_key else None,
+        ),
         notifier=notifier,
     )
